@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Redes Sociales - Deportivas y Más</title>
+<style>
+  :root{
+    --bg:#0d0d0d;
+    --card:#111;
+    --accent:#00eaff;
+    --muted:#9aa3a8;
+    --glass: rgba(255,255,255,0.04);
+  }
+  *{box-sizing:border-box}
+  body{font-family:Inter,Segoe UI,Arial,sans-serif;background:var(--bg);color:#fff;margin:0;}
+  .container{max-width:1000px;margin:40px auto;padding:20px}
+  header{display:flex;align-items:center;gap:16px;margin-bottom:24px}
+  .logo{width:56px;height:56px;border-radius:12px;border:3px solid var(--accent);object-fit:cover}
+  h1{font-size:20px;color:var(--accent)}
+  p.lead{color:var(--muted);margin-top:6px}
+
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:18px;margin-top:28px}
+  .card{background:var(--card);padding:18px;border-radius:12px;display:flex;align-items:center;gap:12px;box-shadow:0 8px 30px rgba(0,0,0,0.6);transition:transform .18s ease}
+  .card:hover{transform:translateY(-6px)}
+  .icon{width:54px;height:54px;border-radius:10px;display:flex;align-items:center;justify-content:center;background:var(--glass);flex-shrink:0}
+  .meta{flex:1}
+  .meta h3{margin:0;font-size:16px;color:#fff}
+  .meta p{margin:4px 0 0;color:var(--muted);font-size:14px}
+  .btn{padding:8px 12px;border-radius:10px;background:linear-gradient(135deg,var(--accent),#0072ff);color:#fff;text-decoration:none;font-weight:600}
+
+  /* Floating social bar */
+  .social-fixed{position:fixed;right:18px;bottom:18px;display:flex;flex-direction:column;gap:10px;z-index:999}
+  .social-fixed a{width:48px;height:48px;border-radius:12px;background:var(--card);display:flex;align-items:center;justify-content:center;box-shadow:0 8px 25px rgba(0,0,0,0.5);text-decoration:none}
+  .social-fixed svg{width:22px;height:22px}
+
+  /* small screens */
+  @media(max-width:520px){.container{margin:20px 12px}.grid{gap:12px}}
+</style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <img src="images/logo.png" alt="logo" class="logo">
+      <div>
+        <h1>Deportivas y Más — Redes Sociales</h1>
+        <p class="lead">Haz clic en un icono para visitar cada perfil. Reemplaza las URLs por las tuyas dentro del código.</p>
+      </div>
+    </header>
+
+    <section class="grid">
+      <!-- Facebook -->
+      <article class="card">
+        <div class="icon" aria-hidden="true">
+          <!-- Facebook SVG -->
+          <svg viewBox="0 0 24 24" fill="currentColor" style="color:#1877F2"><path d="M22 12.07C22 6.48 17.52 2 11.93 2S2 6.48 2 12.07c0 4.98 3.66 9.11 8.44 9.93v-7.03H8.08v-2.9h2.36V9.41c0-2.33 1.4-3.61 3.54-3.61 1.02 0 2.09.18 2.09.18v2.3h-1.18c-1.16 0-1.52.72-1.52 1.46v1.75h2.6l-.42 2.9h-2.18V22c4.78-.82 8.42-4.95 8.42-9.93z"/></svg>
+        </div>
+        <div class="meta">
+          <h3>Facebook</h3>
+          <p>@TuUsuarioFacebook</p>
+        </div>
+        <a class="btn" href="https://www.facebook.com/share/1Chbc3TJb3/" target="_blank" rel="noopener">Ir</a>
+      </article>
+
+      <!-- Instagram -->
+      <article class="card">
+        <div class="icon">
+          <!-- Instagram SVG -->
+          <svg viewBox="0 0 24 24" fill="currentColor" style="color:#d111c8"><path d="M7 2C4.24 2 2 4.24 2 7v10c0 2.76 2.24 5 5 5h10c2.76 0 5-2.24 5-5V7c0-2.76-2.24-5-5-5H7zm5 6.5A4.5 4.5 0 1 1 7.5 13 4.5 4.5 0 0 1 12 8.5zm4.5-.75a1.125 1.125 0 1 1-1.125 1.125A1.125 1.125 0 0 1 16.5 7.75zM12 9.5A2.5 2.5 0 1 0 14.5 12 2.5 2.5 0 0 0 12 9.5z"/></svg>
+        </div>
+        <div class="meta">
+          <h3>Instagram</h3>
+          <p>@TuUsuarioInstagram</p>
+        </div>
+        <a class="btn" href="https://instagram.com/alejandro.sarmiento.921677" target="_blank" rel="noopener">Ir</a>
+      </article>
+
+      <!-- X / Twitter -->
+      <article class="card">
+        <div class="icon">
+          <svg viewBox="0 0 24 24" fill="currentColor" style="color:#1DA1F2"><path d="M22 5.92c-.63.28-1.3.47-2 .55.72-.43 1.27-1.12 1.53-1.94-.67.4-1.42.7-2.21.86A3.49 3.49 0 0 0 12.5 8c0 .27.03.53.09.78-2.9-.14-5.47-1.53-7.19-3.63-.3.52-.47 1.12-.47 1.76 0 1.22.62 2.3 1.56 2.94-.58-.02-1.12-.18-1.6-.44v.04c0 1.7 1.21 3.12 2.82 3.45-.29.08-.6.12-.92.12-.22 0-.44-.02-.65-.06.44 1.38 1.72 2.38 3.24 2.41A6.99 6.99 0 0 1 3 19.54a9.86 9.86 0 0 0 5.33 1.56c6.4 0 9.9-5.3 9.9-9.9v-.45c.68-.49 1.27-1.1 1.74-1.8-.63.28-1.3.47-2 .55z"/></svg>
+        </div>
+        <div class="meta">
+          <h3>X / Twitter</h3>
+          <p>@TuUsuarioX</p>
+        </div>
+        <a class="btn" href="https://x.com/tuusuario" target="_blank" rel="noopener">Ir</a>
+      </article>
+
+      <!-- YouTube -->
+      <article class="card">
+        <div class="icon">
+          <svg viewBox="0 0 24 24" fill="currentColor" style="color:#FF0000"><path d="M23.5 6.2s-.2-1.7-.8-2.4c-.8-.9-1.7-.9-2.1-1-2.9-.2-7.2-.2-7.2-.2h-.1s-4.3 0-7.2.2c-.4.1-1.3.1-2.1 1C.7 4.5.5 6.2.5 6.2S0 8 0 9.8v2.4C0 14 0.5 15.8.5 15.8s.2 1.7.8 2.4c.8.9 1.8.9 2.3 1 1.7.1 7.2.2 7.2.2s4.3 0 7.2-.2c.4-.1 1.3-.1 2.1-1 .6-.7.8-2.4.8-2.4S24 14 24 11.9V9.8c0-2.2-.5-3.6-.5-3.6zM9.7 15.1V8.7l6.1 3.2-6.1 3.2z"/></svg>
+        </div>
+        <div class="meta">
+          <h3>YouTube</h3>
+          <p>/TuCanalYouTube</p>
+        </div>
+        <a class="btn" href="https://youtube.com/tuusuario" target="_blank" rel="noopener">Ir</a>
+      </article>
+
+      <!-- WhatsApp -->
+      <article class="card">
+        <div class="icon">
+          <svg viewBox="0 0 24 24" fill="currentColor" style="color:#25D366"><path d="M20.5 3.5A11.95 11.95 0 0 0 12 0C5.373 0 0 5.373 0 12c0 2.116.56 4.092 1.62 5.86L0 24l6.3-1.62A11.945 11.945 0 0 0 12 24c6.627 0 12-5.373 12-12 0-1.92-.46-3.72-1.5-5.3zM12 21.5c-1.28 0-2.53-.33-3.62-.97l-.26-.15-3.74.96.98-3.64-.17-.3A8.48 8.48 0 0 1 3.5 12c0-4.7 3.8-8.5 8.5-8.5s8.5 3.8 8.5 8.5-3.8 8.5-8.5 8.5zm4.65-6.8c-.25-.12-1.48-.73-1.71-.82-.23-.09-.4-.12-.57.12-.17.24-.65.82-.8.99-.15.17-.3.19-.55.07-.25-.12-1.05-.39-2-1.23-.74-.66-1.24-1.47-1.38-1.72-.14-.25-.02-.38.11-.5.11-.11.25-.29.38-.44.13-.15.17-.26.25-.42.08-.16.04-.31-.02-.43-.06-.12-.57-1.37-.78-1.88-.2-.49-.4-.42-.57-.43l-.48-.01c-.16 0-.42.05-.64.31-.22.26-.86.84-.86 2.05 0 1.21.88 2.38 1 2.55.12.17 1.74 2.78 4.21 3.9 2.47 1.12 2.47.75 2.91.71.44-.05 1.44-.57 1.64-1.12.2-.55.2-1.02.14-1.12-.06-.1-.23-.16-.48-.28z"/></svg>
+        </div>
+        <div class="meta">
+          <h3>WhatsApp</h3>
+          <p>+52 2214266940</p>
+        </div>
+        <a class="btn" href="https://wa.me/521234567890" target="_blank" rel="noopener">Chatear</a>
+      </article>
+
+      <!-- LinkedIn -->
+      <article class="card">
+        <div class="icon">
+          <svg viewBox="0 0 24 24" fi

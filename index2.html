@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Deportivas y Más</title>
+    <link rel="stylesheet" href="estilos2.css">
+</head>
+
+<body>
+
+    <!-- 🔥 ANIMACIÓN DE MOTOS DETRÁS DEL REGISTRO -->
+    <div class="fondo-motos">
+        <img src="images\animaci23o.png" class="moto moto1">
+        <img src="images\animacion.png" class="moto moto2">
+        <img src="images\animacio77.png" class="moto moto3">
+    </div>
+
+    <header>
+        <div class="header-container">
+            <div class="logo-titulo-container">
+                <img src="images/logo.jfif" alt="Logo Moto" class="logo">
+                <h1 class="titulo">Deportivas y Más</h1>
+            </div>
+        </div>
+    </header>
+
+    <div class="registro-container">
+
+        <h2>Registro de Usuario</h2>
+
+        <form class="registro-form" id="form-registro">
+            <label>Nombre completo</label>
+            <input type="text" placeholder="Ingresa tu nombre" required>
+
+            <label>Correo electrónico</label>
+            <input type="email" placeholder="Ingresa tu correo" required>
+
+            <label>Teléfono</label>
+            <input type="text" placeholder="Ingresa tu número" required>
+
+            <label>Contraseña</label>
+            <input type="password" placeholder="Crea una contraseña" required>
+
+            <button type="submit" class="btn-registro">Registrarme</button>
+        </form>
+
+    </div>
+
+    <script>
+        document.getElementById("form-registro").addEventListener("submit", function(e) {
+            e.preventDefault();
+            window.location.href = "inicio.html"; 
+        });
+    </script>
+
+</body>
+</html>

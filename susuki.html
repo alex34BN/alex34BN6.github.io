@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Deportivas y Más - Suzuki GSX-R1000R</title>
+<style>
+/* ===== RESET ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* ===== BODY ===== */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: #0d0d0d; /* Fondo negro elegante */
+    color: #fff;
+}
+
+/* ===== HEADER ===== */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #111;
+    padding: 15px 30px;
+    position: relative;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.5);
+}
+
+.logo-titulo {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.logo {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    border: 3px solid #00eaff; /* Azul neón */
+    object-fit: cover;
+}
+
+.titulo {
+    font-size: 28px;
+    font-weight: bold;
+    color: #00eaff;
+    text-transform: uppercase;
+}
+
+/* ===== MENU ===== */
+#btn-menu {
+    background: #111;
+    color: #00eaff;
+    border: none;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+#btn-menu:hover {
+    color: #ffffff;
+}
+
+.menu-vertical {
+    display: none;
+    flex-direction: column;
+    background: #1a1a1a;
+    position: absolute;
+    top: 70px;
+    right: 30px;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.6);
+    z-index: 10;
+}
+
+.menu-vertical a {
+    padding: 12px 25px;
+    text-decoration: none;
+    color: #00eaff;
+    transition: 0.3s;
+}
+
+.menu-vertical a:hover {
+    background: #00eaff;
+    color: #000;
+}
+
+/* ===== HERO / BANNER ===== */
+.hero {
+    width: 100%;
+    height: 450px;
+    background: url("images/suzuki.png") center/cover no-repeat;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+}
+
+.hero::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: rgba(0,0,0,0.6); /* Overlay oscuro */
+}
+
+.hero h1 {
+    font-size: 48px;
+    color: #00eaff; /* Azul neón */
+    background: rgba(0,0,0,0.5);
+    padding: 15px 30px;
+    border-radius: 15px;
+    text-align: center;
+    position: relative;
+    z-index: 1;
+}
+
+/* ===== SECCIONES ===== */
+.section {
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+.section h2 {
+    font-size: 32px;
+    color: #00eaff;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+/* ===== FICHA TÉCNICA ===== */
+.ficha-container {
+    background: #1a1a1a; /* Fondo oscuro para ficha */
+    border-radius: 20px;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.5);
+    display: flex;
+    flex-wrap: wrap;
+    overflow: hidden;
+    transition: transform 0.3s;
+}
+
+.ficha-container:hover {
+    transform: scale(1.02);
+}
+
+.ficha-imagen {
+    flex: 1 1 450px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.ficha-imagen img {
+    width: 100%;
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(0,198,255,0.5);
+    object-fit: cover;
+}
+
+.ficha-detalles {
+    flex: 1 1 500px;
+    padding: 40px;
+}
+
+.ficha-detalles h1 {
+    font-size: 36px;
+    margin-bottom: 20px;
+    color: #00eaff;
+}
+
+.ficha-detalles h2 {
+    color: #00c6ff;
+    margin-bottom: 15px;
+}
+
+.ficha-detalles ul {
+    list-style: none;
+    padding: 0;
+}
+
+.ficha-detalles ul li {
+    margin-bottom: 12px;
+    font-size: 16px;
+    display: flex;
+    justify-content: space-between;
+    border-bottom: 1px solid #333;
+    padding: 5px 0;
+}
+
+.ficha-detalles ul li strong {
+    color: #00eaff;
+}
+
+/* ===== BOTÓN CONTACTO PREMIUM ===== */
+.btn-contacto {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 15px 30px;
+    background: linear-gradient(135deg, #00c6ff, #0072ff);
+    color: #fff;
+    text-decoration: none;
+    border-radius: 30px;
+    font-weight: bold;
+    font-size: 16px;
+    transition: all 0.3s ease;
+    text-align: center;
+    box-shadow: 0 5px 15px rgba(0,198,255,0.4);
+}
+
+.btn-contacto:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 25px rgba(0,198,255,0.7);
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 900px) {
+    .ficha-container {
+        flex-direction: column;
+    }
+    .ficha-detalles {
+        padding: 20px;
+    }
+    .menu-vertical {
+        right: 15px;
+    }
+}
+
+@media (max-width: 600px) {
+    .hero h1 {
+        font-size: 32px;
+        padding: 10px 15px;
+    }
+
+    .titulo {
+        font-size: 22px;
+    }
+}
+</style>
+</head>
+<body>
+
+<!-- HEADER + MENÚ -->
+<header>
+    <div class="logo-titulo">
+        <img src="images/logo.png" alt="Logo Moto" class="logo">
+        <h1 class="titulo">Deportivas y Más</h1>
+    </div>
+    <button id="btn-menu">☰</button>
+    <div class="menu-vertical" id="menu">
+        <a href="index.html">modelos</a>
+        <a href="inicio.html">modelos</a>
+        <a href="kawazaki.html">kawazaki</a>
+        <a href="registro.html">Registro</a>
+        <a href="contacto.html">Contacto</a>
+    </div>
+</header>
+
+<!-- HERO / BANNER -->
+<section class="hero">
+    <h1>¡Suzuki GSX-R1000R!</h1>
+</section>
+
+<!-- SECCIÓN DESTACADO / FICHA -->
+<section class="section">
+    <h2>Motocicleta Destacada</h2>
+    <div class="ficha-container">
+        <div class="ficha-imagen">
+            <img src="images/suzuki.png" alt="Suzuki GSX-R1000R">
+        </div>
+        <div class="ficha-detalles">
+            <h1>Suzuki GSX-R1000R</h1>
+            <h2>Especificaciones Técnicas</h2>
+            <ul>
+                <li><strong>Motor:</strong> 999.8 cc, 4 cilindros en línea</li>
+                <li><strong>Potencia:</strong> 199 HP</li>
+                <li><strong>Torque:</strong> 117.6 Nm</li>
+                <li><strong>Transmisión:</strong> 6 velocidades Quick Shifter</li>
+                <li><strong>Suspensión Delantera:</strong> Showa BFF invertida</li>
+                <li><strong>Suspensión Trasera:</strong> Showa BFRC-lite</li>
+                <li><strong>Frenos:</strong> Brembo doble disco delantero</li>
+                <li><strong>Neumáticos:</strong> 120/70ZR17 - 190/55ZR17</li>
+                <li><strong>Peso:</strong> 203 kg</li>
+                <li><strong>Combustible:</strong> 16 L</li>
+                <li><strong>Electrónica:</strong> Modos de conducción, control de tracción, launch control</li>
+            </ul>
+            <a href="contacto.html" class="btn-contacto">Solicitar Información</a>
+        </div>
+    </div>
+</section>
+
+<script>
+// Mostrar / ocultar menú
+document.getElementById("btn-menu").addEventListener("click", function() {
+    const menu = document.getElementById("menu");
+    menu.style.display = (menu.style.display === "flex") ? "none" : "flex";
+});
+</script>
+
+</body>
+</html>

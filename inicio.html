@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Menú Vertical</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- ✅ CSS -->
+    <link rel="stylesheet" href="estilo3.css">
+</head>
+
+<body>
+
+    <!-- ✅ BOTÓN -->
+    <button id="btn-modelos">☰ Modelos</button>
+
+    <!-- ✅ MENÚ -->
+    <div class="modelos-vertical" id="modelos">
+        <a href="yamahaR1.html">Yamaha R1</a>
+        <a href="kawazaki.html">Kawasaki</a>
+        <a href="susuki.html">Suzuki</a>
+        <a href="index.html">Página Principal</a>
+    </div>
+
+    <!-- ✅ FONDO ANIMADO -->
+    <div class="fondo-motos">
+        <img src="images/animacio77.png" class="moto moto1">
+        <img src="images/animaci23o.png" class="moto moto2">
+        <img src="images/animacion.png" class="moto moto3">
+    </div>
+
+    <!-- ✅ JS FUNCIONAL -->
+    <script>
+        const boton = document.getElementById("btn-modelos");
+        const modelos = document.getElementById("modelos");
+
+        boton.addEventListener("click", () => {
+            modelos.classList.toggle("activo");
+        });
+    </script>
+
+</body>
+</html>
